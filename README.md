@@ -1,4 +1,4 @@
-# Tikrai ne karlson
+# Wallrunner
 
 First person parkour shooter made in Unity. Run, slide and wallrun through 3 levels and shoot the enemies that chase you. Inspired by Karlson.
 
